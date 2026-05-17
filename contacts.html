@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Контакты и форма для заказа AI-проектов: разработка приложений, генерация контента, обучение LoRA." />
+  <title>Контакты — Иван Иванов</title>
+
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem("theme");
+        if (saved === "light" || saved === "dark") {
+          document.documentElement.setAttribute("data-theme", saved);
+        }
+      } catch (e) {}
+    })();
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <!-- Шапка сайта -->
+  <header class="header">
+    <div class="container header__inner">
+      <a class="logo" href="index.html">Иван<span>.</span> Иванов</a>
+
+      <nav class="nav" data-nav aria-label="Основная навигация">
+        <a class="nav__link" href="index.html">Главная</a>
+        <a class="nav__link" href="portfolio.html">Портфолио</a>
+        <a class="nav__link" href="contacts.html">Контакты</a>
+      </nav>
+
+      <div class="header__actions">
+        <button class="theme-toggle" type="button" data-theme-toggle aria-label="Переключить тему">
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4" />
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41" />
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
+          </svg>
+        </button>
+
+        <button class="burger" type="button" data-burger aria-label="Открыть меню" aria-expanded="false">
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Контент -->
+  <main>
+    <div class="container">
+      <header class="page-header">
+        <h1 class="page-header__title">Контакты</h1>
+        <p class="page-header__subtitle">
+          Свяжитесь со мной любым удобным способом или отправьте описание задачи через форму ниже.
+        </p>
+      </header>
+
+      <div class="contacts-layout">
+        <!-- Левая колонка: контактные ссылки -->
+        <aside class="contacts-block">
+          <h2>Где меня найти</h2>
+          <ul class="contact-list">
+            <li>
+              <a href="https://t.me/username" target="_blank" rel="noopener noreferrer">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21.4 4.5L2.9 11.6c-1.3.5-1.3 1.2-.2 1.5l4.7 1.5L18.2 7c.5-.3 1-.2.6.2l-8.7 7.9-.3 4.6c.5 0 .7-.2 1-.5l2.4-2.3 4.8 3.6c.9.5 1.5.2 1.8-.8L23 6c.4-1.3-.5-2-1.6-1.5z"/></svg>
+                Telegram
+              </a>
+            </li>
+            <li>
+              <a href="https://vk.com/username" target="_blank" rel="noopener noreferrer">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.8 17.5c-5.5 0-9-3.8-9.2-10h2.8c.1 4.6 2.2 6.5 3.8 6.9V7.5h2.7v4c1.6-.2 3.3-2 3.9-4h2.7c-.4 2.5-2.2 4.4-3.5 5.2 1.3.6 3.4 2.2 4.2 5.3h-3c-.6-2-2.2-3.5-4.3-3.7v3.7h-.1z"/></svg>
+                VK
+              </a>
+            </li>
+            <li>
+              <a href="mailto:email@example.com">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+                Email
+              </a>
+            </li>
+            <li>
+              <a href="https://twitter.com/username" target="_blank" rel="noopener noreferrer">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M22 5.8c-.7.3-1.5.6-2.4.7.9-.5 1.5-1.3 1.8-2.3-.8.5-1.7.8-2.6 1-.8-.8-1.9-1.3-3.1-1.3-2.4 0-4.3 1.9-4.3 4.3 0 .3 0 .7.1 1C7.7 9 4.1 7 1.7 4c-.4.6-.6 1.3-.6 2.1 0 1.5.8 2.8 1.9 3.6-.7 0-1.4-.2-2-.5v.1c0 2.1 1.5 3.8 3.4 4.2-.4.1-.8.1-1.2.1-.3 0-.6 0-.8-.1.6 1.7 2.2 3 4.1 3-1.5 1.2-3.4 1.9-5.4 1.9H0c2 1.3 4.3 2 6.8 2 8.1 0 12.6-6.7 12.6-12.6V8c.9-.7 1.7-1.4 2.3-2.2z"/></svg>
+                Twitter
+              </a>
+            </li>
+            <li>
+              <a href="https://youtube.com/@username" target="_blank" rel="noopener noreferrer">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M23 7s-.2-1.5-.9-2.2c-.8-.9-1.7-.9-2.2-1C16.7 3.5 12 3.5 12 3.5s-4.7 0-7.9.3c-.5.1-1.4.1-2.2 1C1.2 5.5 1 7 1 7s-.2 1.8-.2 3.5v1.6C.8 13.8 1 15.5 1 15.5s.2 1.5.9 2.2c.8.9 1.9.9 2.4 1 1.7.2 7.7.3 7.7.3s4.7 0 7.9-.3c.5-.1 1.4-.1 2.2-1 .7-.7.9-2.2.9-2.2s.2-1.7.2-3.5v-1.6C23.2 8.7 23 7 23 7zM9.7 14.6V8.3l6.2 3.2-6.2 3.1z"/></svg>
+                YouTube
+              </a>
+            </li>
+            <li>
+              <a href="https://tiktok.com/@username" target="_blank" rel="noopener noreferrer">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19.6 6.3c-1.5-.3-2.7-1.2-3.4-2.5-.3-.5-.5-1.1-.5-1.7V2h-3.4v13.6c0 1.5-1.2 2.7-2.7 2.7-.5 0-1-.1-1.4-.4-.8-.5-1.3-1.4-1.3-2.4 0-1.5 1.2-2.7 2.7-2.7.3 0 .6 0 .8.1V9.5c-.3 0-.6-.1-.8-.1-3.4 0-6.1 2.7-6.1 6.1 0 2.1 1 3.9 2.7 5 1 .7 2.2 1.1 3.4 1.1 3.4 0 6.1-2.7 6.1-6.1V8.9c1.4.9 3 1.5 4.7 1.5V7c-.3 0-.5 0-.8-.1z"/></svg>
+                TikTok
+              </a>
+            </li>
+          </ul>
+        </aside>
+
+        <!-- Правая колонка: форма обратной связи -->
+        <section class="contacts-block">
+          <h2>Заказ или сотрудничество</h2>
+          <form class="form" data-contact-form novalidate>
+            <div class="form__field">
+              <label class="form__label" for="field-name">Имя</label>
+              <input class="form__input" id="field-name" name="name" type="text" placeholder="Как к вам обращаться?" autocomplete="name" />
+              <span class="form__error">Пожалуйста, введите имя</span>
+            </div>
+
+            <div class="form__field">
+              <label class="form__label" for="field-email">Email</label>
+              <input class="form__input" id="field-email" name="email" type="email" placeholder="you@example.com" autocomplete="email" />
+              <span class="form__error">Введите корректный email</span>
+            </div>
+
+            <div class="form__field">
+              <label class="form__label" for="field-messenger">Telegram или другой мессенджер</label>
+              <input class="form__input" id="field-messenger" name="messenger" type="text" placeholder="@username, WhatsApp, Discord и т.д." />
+              <span class="form__error">Укажите контакт для связи</span>
+            </div>
+
+            <div class="form__field">
+              <label class="form__label" for="field-project-type">Тип проекта</label>
+              <select class="form__select" id="field-project-type" name="projectType">
+                <option value="">Выберите тип проекта…</option>
+                <option value="app">Разработка приложения</option>
+                <option value="content">Генерация контента</option>
+                <option value="lora">Обучение LoRA</option>
+                <option value="other">Другое</option>
+              </select>
+              <span class="form__error">Выберите тип проекта</span>
+            </div>
+
+            <div class="form__field">
+              <label class="form__label" for="field-description">Описание задачи</label>
+              <textarea class="form__textarea" id="field-description" name="description" placeholder="Расскажите о задаче, целях и сроках. Чем подробнее — тем лучше."></textarea>
+              <span class="form__error">Опишите задачу подробнее (мин. 10 символов)</span>
+            </div>
+
+            <button class="btn btn--primary" type="submit">
+              Отправить
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="22" y1="2" x2="11" y2="13"/>
+                <polygon points="22 2 15 22 11 13 2 9 22 2"/>
+              </svg>
+            </button>
+
+            <div class="form__success" data-form-success role="status" aria-live="polite"></div>
+          </form>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <!-- Подвал -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__copy">© <span data-year>2026</span> Иван Иванов. Все права защищены.</div>
+      <div class="footer__social" aria-label="Социальные сети">
+        <a href="https://t.me/username" target="_blank" rel="noopener noreferrer" aria-label="Telegram">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21.4 4.5L2.9 11.6c-1.3.5-1.3 1.2-.2 1.5l4.7 1.5L18.2 7c.5-.3 1-.2.6.2l-8.7 7.9-.3 4.6c.5 0 .7-.2 1-.5l2.4-2.3 4.8 3.6c.9.5 1.5.2 1.8-.8L23 6c.4-1.3-.5-2-1.6-1.5z"/></svg>
+        </a>
+        <a href="https://vk.com/username" target="_blank" rel="noopener noreferrer" aria-label="VK">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.8 17.5c-5.5 0-9-3.8-9.2-10h2.8c.1 4.6 2.2 6.5 3.8 6.9V7.5h2.7v4c1.6-.2 3.3-2 3.9-4h2.7c-.4 2.5-2.2 4.4-3.5 5.2 1.3.6 3.4 2.2 4.2 5.3h-3c-.6-2-2.2-3.5-4.3-3.7v3.7h-.1z"/></svg>
+        </a>
+        <a href="https://youtube.com/@username" target="_blank" rel="noopener noreferrer" aria-label="YouTube">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M23 7s-.2-1.5-.9-2.2c-.8-.9-1.7-.9-2.2-1C16.7 3.5 12 3.5 12 3.5s-4.7 0-7.9.3c-.5.1-1.4.1-2.2 1C1.2 5.5 1 7 1 7s-.2 1.8-.2 3.5v1.6C.8 13.8 1 15.5 1 15.5s.2 1.5.9 2.2c.8.9 1.9.9 2.4 1 1.7.2 7.7.3 7.7.3s4.7 0 7.9-.3c.5-.1 1.4-.1 2.2-1 .7-.7.9-2.2.9-2.2s.2-1.7.2-3.5v-1.6C23.2 8.7 23 7 23 7zM9.7 14.6V8.3l6.2 3.2-6.2 3.1z"/></svg>
+        </a>
+        <button class="theme-toggle" type="button" data-theme-toggle aria-label="Переключить тему">
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4" />
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41" />
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
+          </svg>
+        </button>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
