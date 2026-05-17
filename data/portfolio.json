@@ -1,0 +1,76 @@
+[
+  {
+    "id": "video-001",
+    "title": "AI-видео: Неоновый город",
+    "category": "video",
+    "description": "Сгенерированное видео с использованием ComfyUI и видеомоделей. Стилизация в стиле киберпанк.",
+    "tags": ["ComfyUI", "Video Generation", "AnimateDiff"],
+    "thumbnail": "assets/images/sample-video-thumb.jpg",
+    "mediaUrl": "assets/video/demo1.mp4"
+  },
+  {
+    "id": "video-002",
+    "title": "AI-видео: Природа в движении",
+    "category": "video",
+    "description": "Короткометражное видео, созданное полностью с помощью AI-инструментов и собственной LoRA.",
+    "tags": ["ComfyUI", "LoRA", "Video"],
+    "thumbnail": "assets/images/sample-video-thumb-2.jpg",
+    "mediaUrl": "assets/video/demo2.mp4"
+  },
+  {
+    "id": "audio-001",
+    "title": "AI-трек: Synthwave Dreams",
+    "category": "audio",
+    "description": "Электронный трек, сгенерированный AI-моделью с последующей пост-обработкой.",
+    "tags": ["Audio Generation", "Synthwave"],
+    "thumbnail": "assets/images/sample-audio-cover.jpg",
+    "mediaUrl": "assets/audio/track1.mp3"
+  },
+  {
+    "id": "audio-002",
+    "title": "AI-трек: Ambient Space",
+    "category": "audio",
+    "description": "Атмосферная композиция, идеально подходящая для медитации и фоновой музыки.",
+    "tags": ["Audio Generation", "Ambient"],
+    "thumbnail": "assets/images/sample-audio-cover-2.jpg",
+    "mediaUrl": "assets/audio/track2.mp3"
+  },
+  {
+    "id": "screenshot-001",
+    "title": "Портрет: Cyberpunk Style",
+    "category": "screenshot",
+    "description": "Сгенерированный портрет с использованием собственной LoRA и продвинутых workflow в ComfyUI.",
+    "tags": ["ComfyUI", "LoRA", "Image Generation"],
+    "thumbnail": "assets/images/sample-screen-thumb-1.jpg",
+    "mediaUrl": "assets/images/sample-screen-full-1.jpg"
+  },
+  {
+    "id": "screenshot-002",
+    "title": "Концепт-арт: Fantasy World",
+    "category": "screenshot",
+    "description": "Концептуальное изображение фэнтези-локации, созданное в ComfyUI.",
+    "tags": ["ComfyUI", "Concept Art"],
+    "thumbnail": "assets/images/sample-screen-thumb-2.jpg",
+    "mediaUrl": "assets/images/sample-screen-full-2.jpg"
+  },
+  {
+    "id": "app-001",
+    "title": "AI Image Generator App",
+    "category": "app",
+    "description": "Приложение для генерации изображений на базе ComfyUI с дружелюбным интерфейсом.",
+    "tags": ["App Development", "ComfyUI", "Python"],
+    "thumbnail": "assets/images/sample-app-thumb-1.jpg",
+    "mediaUrl": "assets/images/sample-app-thumb-1.jpg",
+    "appUrl": "https://example.com/app1"
+  },
+  {
+    "id": "app-002",
+    "title": "Indie Game: AI Quest",
+    "category": "app",
+    "description": "Инди-игра в жанре приключения с AI-генерируемыми персонажами и локациями.",
+    "tags": ["Game Development", "Unity", "AI"],
+    "thumbnail": "assets/images/sample-game-thumb.jpg",
+    "mediaUrl": "assets/images/sample-game-thumb.jpg",
+    "appUrl": "https://example.com/game1"
+  }
+]
